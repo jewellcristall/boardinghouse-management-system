@@ -1,0 +1,516 @@
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px #1A1A2E inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  transition: background-color 9999s ease-in-out 0s;
+  background-color: transparent !important;
+  color: #ffffff !important;
+}
+.main-content{
+  overflow: hidden;
+}
+  .form-container {
+    background: #1A1A2E;
+    padding: 1rem 3rem;
+    border-radius: 10px;
+    border: 1px solid rgb(78, 88, 116);
+    height: 600px; /* Fixed height */
+    overflow-y: auto; /* Scroll inside if content is tall */
+    margin: 0 2rem;
+    overflow: hidden;
+  }
+
+  .tabs {
+
+    display: flex;
+    gap: 10px;
+    margin: 20px 0 ;
+    background-color: #2b0869;
+    justify-content: space-between;
+  }
+
+  .tab {
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: white;
+    width: 20%;
+    align-items: center;
+    text-align: center;
+    font-size: 15px;
+  }
+
+  .tab.active {
+    background: #7c3aed;
+  }
+
+  .form-group {
+    margin-bottom: 15px;
+  }
+
+  .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+  }
+
+  .inputs{
+    display: flex;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgb(78, 88, 116);
+    border-radius: 6px;
+    background: #1A1A2E;
+    color: white;
+  }
+  
+  .form-group  input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgb(78, 88, 116);
+    border-radius: 6px;
+    background: #1A1A2E;
+    color: white;
+  }
+  .inputs  input{
+    width: 100%;
+    padding: 0px;
+    border: none;
+    border-radius: 0px;
+    background: #1A1A2E;
+    color: white;
+    outline: none;
+    padding-left: 10px;
+  }
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1) brightness(2);
+    cursor: pointer;
+  }
+  
+  .form-row {
+    display: flex;
+    gap: 20px;
+    
+  }
+
+  .form-row .form-group {
+    flex: 1;
+  }
+
+  .tab-content {
+    display: none;
+  }
+
+  .tab-content.active {
+    display: block;
+    height: 450px;
+    padding: 10px;
+     overflow: auto;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* Internet Explorer 10+ */
+  }
+  .check{
+    display: flex;
+    width: 100%;
+    background: #1A1A2E;
+    color: white;
+    font-size: 12px;
+    align-items: center;
+  }
+  .check:first-child{
+    margin-top: 1.5rem;
+  }
+  .check input{
+    height: 1rem;
+    width: 1rem;
+    margin-right: .5rem;
+  }
+  
+  .form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: #1A1A2E;
+    color: #fff;
+    border: 1px solid #333;
+    padding: 10px;
+    border-radius: 6px;
+    width: 100%;
+    font-size: 14px;
+    position: relative;
+    background-image: url('data:image/svg+xml;utf8,<svg fill="white" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 14px;
+    padding-right: 30px;
+  }
+  
+  select:focus {
+    border-color: #9b5de5;
+    outline: none;
+    box-shadow: 0 0 5px #9b5de5;
+  }
+  
+  option {
+    background-color: #1d1d38;
+    color: #fff;
+  }
+  .btn-register{
+    background-color: #7c3aed;
+    color: white;
+    padding: 5px 1rem;
+    border: 1px solid #9b5de5;
+    border-radius: 5px;
+    cursor: pointer;
+    order: 2;
+  }
+  .btn-register:hover{
+    background-color: #2b0869;
+  }
+  .agreement-check {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 5px;
+    border-left: 4px solid #007bff;
+  }
+  
+  .agreement-check input[type="checkbox"] {
+    margin-right: 10px;
+  }
+  
+  .agreement-check label {
+    font-weight: normal;
+    cursor: pointer;
+  }
+
+  .contract-preview-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.contract-header {
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+.contract-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+.contract-subtitle {
+    font-size: 16px;
+    color: #666;
+}
+.contract-body {
+    line-height: 1.6;
+    margin: 20px 0;
+}
+.contract-section {
+    margin-bottom: 15px;
+}
+.contract-section-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.signature-section {
+    margin-top: 40px;
+}
+.signature-line {
+    border-top: 1px solid #000;
+    width: 250px;
+    margin: 0px 0 0px;
+    display: inline-block;
+}
+.signature-label {
+    font-size: 14px;
+    color: #555;
+}
+.terms-list {
+    padding-left: 20px;
+}
+.terms-list li {
+    margin-bottom: 10px;
+}
+
+
+/* Button Container Styles */
+.btns {
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  background: transparent;
+  z-index: 100;
+}
+
+/* Button Styles */
+button.prev, 
+button.next,
+button.btn-register {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+button.prev {
+  background-color: transparent;
+  border: 1px solid #7c3aed;
+  color: #7c3aed;
+  order: 1; /* Ensure Prev is on left */
+}
+
+button.prev:hover {
+  border-color: #ba95fa;
+  color: #ba95fa;
+}
+
+button.next {
+  background-color: #7c3aed;
+  color: white;
+  order: 2; /* Ensure Next is on right */
+  margin-left: auto; /* Push to right */
+}
+
+button.next:hover {
+  background-color: #280a5c;
+  transform: translateY(-2px);
+}
+
+.required-asterisk {
+  color: red;
+  margin-left: 0.2rem;
+}
+
+.radio-group {
+  display: flex;
+  gap: 2rem;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 15px;
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+.radio-label input[type="radio"] {
+  accent-color: #7c3aed; /* Green color */
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.invalid-radio-group label {
+  color: #dc3545 !important; /* red */
+}
+
+.invalid-radio-group .radio-label {
+  color: #dc3545;
+}
+
+/* Disabled Tab Style */
+.tab.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* Contract Styles */
+.contract-preview {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.contract-notice {
+  background-color: #e7f4ff;
+  color: #0056b3;
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.contract-body {
+  font-family: 'Times New Roman', Times, serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.signature-line {
+  border-top: 1px solid #333;
+  width: 80%;
+  margin: 15px 0;
+  height: 1px;
+}
+
+/* Form Container Adjustment */
+.form-container {
+  padding-bottom: 100px;
+}
+
+/* Tab Content Adjustment */
+.tab-content {
+  min-height: calc(100vh - 200px);
+  overflow-y: auto;
+  padding-bottom: 80px;
+}
+.witness_name{
+  padding: 2px 5px;
+}
+
+/* Basic Modal Styling */
+.modal {
+  display: none;
+   position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(26, 26, 46, 0.85); 
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 10px;
+    overflow: hidden;
+}
+.modal-content {
+  background: #1A1A2E;
+    padding: 25px 30px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+    color: #f4f4f4;
+    position: relative;
+    animation: fadeIn 0.3s ease;
+}
+.close-modal-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #bbb;
+    transition: color 0.2s;
+}
+.close-modal-btn:hover, .close-modal-btn:focus {
+  color: #ffffff;
+}
+.modal-content h2 {
+    font-size: 20px;
+    color: #7C3AED;
+    margin-bottom: 10px;
+}
+.modal-content p {
+    font-size: 14px;
+    color: #dddddd;
+    margin: 5px 0;
+}
+/* Buttons Container */
+.modal-buttons {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Buttons Style */
+.btn-modal {
+    padding: 10px 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+.btn-modal i {
+    margin-right: 6px;
+}
+
+/* Action Buttons */
+.btn-action {
+    background-color: #7C3AED;
+    color: #fff;
+}
+.btn-action:hover {
+    background-color: #5b25c5;
+}
+
+/* Primary Button */
+.btn-primary {
+    background-color: #4C1D95;
+    color: white;
+}
+.btn-primary:hover {
+    background-color: #3b1475;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.payment-summary-box {
+    background-color: #f9f9f9; /* Or your theme's light variant */
+    color: #333; /* Adjust for theme */
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+}
+.payment-summary-box p {
+    margin: 5px 0;
+}
+.payment-summary-box hr {
+    border: 0;
+    border-top: 1px dashed #ccc;
+    margin: 10px 0;
+}
+#summary_appliances_list {
+    list-style-type: none;
+    padding-left: 20px;
+    margin-top: 5px;
+    font-size: 0.9em;
+}
+#summary_appliances_list li {
+    margin-bottom: 3px;
+}

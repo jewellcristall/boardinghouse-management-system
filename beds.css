@@ -1,0 +1,342 @@
+/* Search and Filter Section */
+.search-filter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+    border: 1px solid rgb(78, 88, 116);
+    padding: 15px;
+    border-radius: 7px;
+  }
+  
+  .search-box {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    max-width: 80%;
+  }
+  
+  .tenantSearch {
+    flex-grow: 1;
+    padding: 8px 15px;
+    border: 1px solid rgb(78, 88, 116);
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: transparent;
+    color: rgb(172, 172, 172);
+    outline: none;
+  }
+  .tenantSearch input{
+    outline: none;
+    background-color: transparent;
+    border: none;
+    color: white;
+  }
+  .tenantSearch input::placeholder{
+    color: rgb(172, 172, 172);
+  }
+  
+  .filter-options {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  #statusFilter {
+    min-width: 8rem;
+    padding: 7px;
+    border: 1px solid rgb(78, 88, 116);
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: transparent;
+    color: white;
+    outline: none;
+    border: 1px solid rgb(78, 88, 116);
+    background-color: #1A1A2E;
+  }
+  /* Basic styling for the dropdown */
+  /* Dropdown Styles */
+  .dropdown {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .dropdown-btn {
+    padding: 10px 15px;
+    background-color: #1A1A2E;
+    border: 1px solid rgb(78, 88, 116);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+    color: rgb(233, 233, 233);
+  }
+  
+  .dropdown-btn:hover {
+    background: #8367C7;
+  }
+  
+  .dropdown-btn i {
+    font-size: 14px;
+  }
+  
+  .dropdown-content {
+    display: none;
+    right: 0%;
+    position: absolute;
+    min-width: 200px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    z-index: 100;
+    padding: 5px 0;
+    border: 1px solid rgb(78, 88, 116);
+    background-color: #1A1A2E;
+    margin-top: 10px;
+  }
+  
+  .dropdown-content hr {
+    margin: 5px 0;
+    border: none;
+    border: 1px solid rgb(78, 88, 116);
+  }
+  
+  .dropdown-section {
+    padding: 8px 15px;
+    font-size: 12px;
+    color: #7f8c8d;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  
+  .dropdown-content button {
+    width: 100%;
+    padding: 8px 15px;
+    text-align: left;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+    background-color: #1A1A2E;
+    color: white;
+  }
+  
+  .dropdown-content button:hover {
+    background: #8367C7;
+  }
+  
+  .dropdown-content button i {
+    width: 18px;
+    text-align: center;
+    font-size: 12px;
+  }
+  
+  
+  /* Show dropdown when active */
+  .dropdown.active .dropdown-content {
+    display: block;
+  }
+  
+  .dropdown.active .dropdown-btn {
+    background: #8367C7;
+  }
+  .sort-option, .sort-direction {
+    position: relative;
+    padding-right: 30px !important;
+  }
+  
+  .checkmark {
+    position: absolute;
+    right: 15px;
+    color: #ffffff;
+    display: none;
+  }
+  
+  .sort-option.active .checkmark,
+  .sort-direction.active .checkmark {
+    display: inline-block;
+  }
+  
+  #sortDisplay {
+    margin-left: 5px;
+  }
+  /* Container for the table */
+  .tenant-table-container {
+    margin-top: 20px;
+    background-color: transparent;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Table Styling */
+  .tenant-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: transparent;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  /* Header Styling */
+  .header-buttons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  /* Remove download button specific styles */
+  .download-btn {
+    background: #2c2f45;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .add-tnt-btn {
+    background: #805ad5;
+  }
+
+  .tenant-table thead {
+    border: 1px solid rgb(78, 88, 116);
+    color: rgb(187, 187, 187);
+  }
+  
+  .tenant-table th {
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 13px;
+    
+  }
+  
+  /* Row Styling */
+  .tenant-table tbody tr {
+    border: 1px solid rgb(78, 88, 116);
+    
+  }
+  
+  .tenant-table td {
+    padding: 12px 15px;
+    font-size: 13px;
+    color: #e9e9e9;
+  }
+  .tenant-table td:first-child{
+    font-size: 1.5rem;
+    padding: 0 0 0 20px;
+  }
+  
+  /* Hover effect for rows */
+  .tenant-table tbody tr:hover {
+    background-color: transparent;
+  }
+  
+  /* Status Badge Styling */
+  .status-badge {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 16px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+    color: #fff;
+    background: #888;
+    margin: 0;
+    vertical-align: middle;
+  }
+  
+  .status-badge.pending {
+    background-color: #f39c12;
+  }
+  
+  .status-badge.active {
+    background-color: #2ecc71;
+  }
+  
+  .status-badge.overdue {
+    background-color: #e74c3c;
+  }
+  
+  .status-badge.occupied {
+    background: #dc3545;
+  }
+  
+  .status-badge.available {
+    background: #28a745;
+  }
+  
+  /* Hide the dropdown initially */
+  .dropdown-menu {
+    display: none;
+    position: absolute;
+    background-color: white;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    min-width: 160px;
+    border-radius: 8px;
+  }
+  
+  .dropdown-item {
+    padding: 8px 16px;
+    cursor: pointer;
+    border: none;
+    width: 100%;
+    text-align: left;
+    background-color: white;
+  }
+  
+  .dropdown-item:hover {
+    background-color: #f1f1f1;
+  }
+  
+  /* Actions (buttons) Styling */
+  .action-btn {
+    padding: 6px 12px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .action-btn:hover {
+    background-color: #979797;
+  }
+  
+  .action-btn:focus {
+    outline: none;
+  }
+  
+  /* Position the dropdown menu relative to the button */
+  .tenant-table-container {
+    position: relative;
+  }
+  /* Remove modal specific styles */
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+  }
+
+  .modal-content {
+    background-color: #1A1A2E;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid rgb(78, 88, 116);
+    border-radius: 8px;
+    width: 80%;
+    max-width: 500px;
+  }

@@ -1,0 +1,932 @@
+[27-May-2025 00:32:54 Europe/Berlin] POST data: Array
+(
+    [school_year] => 3
+    [semester] => 0
+)
+
+[27-May-2025 00:32:54 Europe/Berlin] Active tenants for January: 0
+[27-May-2025 00:32:54 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'appl.cost' in 'field list' in C:\xampp\htdocs\bh_db\generate_report.php:153
+Stack trace:
+#0 C:\xampp\htdocs\bh_db\generate_report.php(153): mysqli->prepare('\r\n        SELEC...')
+#1 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 153
+[27-May-2025 00:32:58 Europe/Berlin] POST data: Array
+(
+    [school_year] => 1
+    [semester] => 0
+)
+
+[27-May-2025 00:32:58 Europe/Berlin] Active tenants for January: 1
+[27-May-2025 00:32:58 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'appl.cost' in 'field list' in C:\xampp\htdocs\bh_db\generate_report.php:153
+Stack trace:
+#0 C:\xampp\htdocs\bh_db\generate_report.php(153): mysqli->prepare('\r\n        SELEC...')
+#1 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 153
+[27-May-2025 00:33:44 Europe/Berlin] POST data: Array
+(
+    [school_year] => 3
+    [semester] => 0
+)
+
+[27-May-2025 00:33:44 Europe/Berlin] Active tenants for January: 0
+[27-May-2025 00:33:44 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'appl.cost' in 'field list' in C:\xampp\htdocs\bh_db\generate_report.php:153
+Stack trace:
+#0 C:\xampp\htdocs\bh_db\generate_report.php(153): mysqli->prepare('\r\n        SELEC...')
+#1 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 153
+[27-May-2025 00:36:10 Europe/Berlin] POST data: Array
+(
+    [school_year] => 1
+    [semester] => 0
+)
+
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for January: 1
+[27-May-2025 00:36:10 Europe/Berlin] Charges for January: 0
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for February: 0
+[27-May-2025 00:36:10 Europe/Berlin] Charges for February: 0
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for March: 1
+[27-May-2025 00:36:10 Europe/Berlin] Charges for March: 0
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for April: 1
+[27-May-2025 00:36:10 Europe/Berlin] Charges for April: 0
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for May: 2
+[27-May-2025 00:36:10 Europe/Berlin] Charges for May: 200
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for June: 2
+[27-May-2025 00:36:10 Europe/Berlin] Charges for June: 200
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for July: 1
+[27-May-2025 00:36:10 Europe/Berlin] Charges for July: 0
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for August: 0
+[27-May-2025 00:36:10 Europe/Berlin] Charges for August: 0
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for September: 0
+[27-May-2025 00:36:10 Europe/Berlin] Charges for September: 0
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for October: 1
+[27-May-2025 00:36:10 Europe/Berlin] Charges for October: 0
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for November: 1
+[27-May-2025 00:36:10 Europe/Berlin] Charges for November: 0
+[27-May-2025 00:36:10 Europe/Berlin] Active tenants for December: 1
+[27-May-2025 00:36:10 Europe/Berlin] Charges for December: 0
+[27-May-2025 00:53:04 Europe/Berlin] POST data: Array
+(
+    [school_year] => 1
+    [semester] => 0
+)
+
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for January: 1
+[27-May-2025 00:53:04 Europe/Berlin] Charges for January: 0
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for February: 0
+[27-May-2025 00:53:04 Europe/Berlin] Charges for February: 0
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for March: 1
+[27-May-2025 00:53:04 Europe/Berlin] Charges for March: 0
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for April: 1
+[27-May-2025 00:53:04 Europe/Berlin] Charges for April: 0
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for May: 2
+[27-May-2025 00:53:04 Europe/Berlin] Charges for May: 200
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for June: 2
+[27-May-2025 00:53:04 Europe/Berlin] Charges for June: 200
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for July: 1
+[27-May-2025 00:53:04 Europe/Berlin] Charges for July: 0
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for August: 0
+[27-May-2025 00:53:04 Europe/Berlin] Charges for August: 0
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for September: 0
+[27-May-2025 00:53:04 Europe/Berlin] Charges for September: 0
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for October: 1
+[27-May-2025 00:53:04 Europe/Berlin] Charges for October: 0
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for November: 1
+[27-May-2025 00:53:04 Europe/Berlin] Charges for November: 0
+[27-May-2025 00:53:04 Europe/Berlin] Active tenants for December: 1
+[27-May-2025 00:53:04 Europe/Berlin] Charges for December: 0
+[27-May-2025 10:12:56 Europe/Berlin] POST data: Array
+(
+    [school_year] => 3
+    [semester] => 1
+)
+
+[27-May-2025 10:12:56 Europe/Berlin] Active tenants for August: 0
+[27-May-2025 10:12:56 Europe/Berlin] Charges for August: 0
+[27-May-2025 10:12:56 Europe/Berlin] Active tenants for September: 0
+[27-May-2025 10:12:56 Europe/Berlin] Charges for September: 0
+[27-May-2025 10:12:56 Europe/Berlin] Active tenants for October: 0
+[27-May-2025 10:12:56 Europe/Berlin] Charges for October: 0
+[27-May-2025 10:12:56 Europe/Berlin] Active tenants for November: 0
+[27-May-2025 10:12:56 Europe/Berlin] Charges for November: 0
+[27-May-2025 10:12:56 Europe/Berlin] Active tenants for December: 0
+[27-May-2025 10:12:56 Europe/Berlin] Charges for December: 0
+[27-May-2025 10:13:10 Europe/Berlin] POST data: Array
+(
+    [school_year] => 3
+    [semester] => 0
+)
+
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for January: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for January: 0
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for February: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for February: 0
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for March: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for March: 0
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for April: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for April: 0
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for May: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for May: 0
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for June: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for June: 0
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for July: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for July: 0
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for August: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for August: 0
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for September: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for September: 0
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for October: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for October: 0
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for November: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for November: 0
+[27-May-2025 10:13:10 Europe/Berlin] Active tenants for December: 0
+[27-May-2025 10:13:10 Europe/Berlin] Charges for December: 0
+[27-May-2025 10:13:19 Europe/Berlin] POST data: Array
+(
+    [school_year] => 1
+    [semester] => 0
+)
+
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for January: 1
+[27-May-2025 10:13:19 Europe/Berlin] Charges for January: 0
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for February: 0
+[27-May-2025 10:13:19 Europe/Berlin] Charges for February: 0
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for March: 1
+[27-May-2025 10:13:19 Europe/Berlin] Charges for March: 0
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for April: 1
+[27-May-2025 10:13:19 Europe/Berlin] Charges for April: 0
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for May: 2
+[27-May-2025 10:13:19 Europe/Berlin] Charges for May: 200
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for June: 2
+[27-May-2025 10:13:19 Europe/Berlin] Charges for June: 200
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for July: 1
+[27-May-2025 10:13:19 Europe/Berlin] Charges for July: 0
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for August: 0
+[27-May-2025 10:13:19 Europe/Berlin] Charges for August: 0
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for September: 0
+[27-May-2025 10:13:19 Europe/Berlin] Charges for September: 0
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for October: 1
+[27-May-2025 10:13:19 Europe/Berlin] Charges for October: 0
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for November: 1
+[27-May-2025 10:13:19 Europe/Berlin] Charges for November: 0
+[27-May-2025 10:13:19 Europe/Berlin] Active tenants for December: 1
+[27-May-2025 10:13:19 Europe/Berlin] Charges for December: 0
+[27-May-2025 10:13:42 Europe/Berlin] POST data: Array
+(
+    [year_sem_id] => 7
+    [sy_display] => 2027-2028
+    [sem_display] => First Semester
+    [report_as_of_date] => 2025-05-27
+    [print_filter_status] => all_sy_sem_relevant
+)
+
+[27-May-2025 10:14:18 Europe/Berlin] POST data: Array
+(
+    [year_sem_id] => 7
+    [sy_display] => 2027-2028
+    [sem_display] => First Semester
+    [report_as_of_date] => 2025-05-27
+    [print_filter_status] => all_sy_sem_relevant
+)
+
+[28-May-2025 15:02:31 Europe/Berlin] POST data: Array
+(
+    [year_sem_id] => 7
+    [sy_display] => 2027-2028
+    [sem_display] => First Semester
+    [report_as_of_date] => 2025-05-28
+    [print_filter_status] => all_sy_sem_relevant
+)
+
+[28-May-2025 15:05:24 Europe/Berlin] POST data: Array
+(
+    [year_sem_id] => 8
+    [sy_display] => 2027-2028
+    [sem_display] => Second Semester
+    [report_as_of_date] => 2025-05-28
+    [print_filter_status] => all_sy_sem_relevant
+)
+
+[28-May-2025 15:06:23 Europe/Berlin] POST data: Array
+(
+    [school_year] => 3
+    [semester] => 1
+)
+
+[28-May-2025 15:06:23 Europe/Berlin] Active tenants for August: 1
+[28-May-2025 15:06:23 Europe/Berlin] Charges for August: 0
+[28-May-2025 15:06:23 Europe/Berlin] Active tenants for September: 1
+[28-May-2025 15:06:23 Europe/Berlin] Charges for September: 0
+[28-May-2025 15:06:23 Europe/Berlin] Active tenants for October: 1
+[28-May-2025 15:06:23 Europe/Berlin] Charges for October: 0
+[28-May-2025 15:06:23 Europe/Berlin] Active tenants for November: 1
+[28-May-2025 15:06:23 Europe/Berlin] Charges for November: 0
+[28-May-2025 15:06:23 Europe/Berlin] Active tenants for December: 1
+[28-May-2025 15:06:23 Europe/Berlin] Charges for December: 0
+[28-May-2025 23:08:55 Europe/Berlin] POST data: Array
+(
+    [school_year] => 1
+    [semester] => 1
+)
+
+[28-May-2025 23:08:55 Europe/Berlin] Active tenants for August: 2
+[28-May-2025 23:08:55 Europe/Berlin] Charges for August: 0
+[28-May-2025 23:08:55 Europe/Berlin] Active tenants for September: 2
+[28-May-2025 23:08:55 Europe/Berlin] Charges for September: 0
+[28-May-2025 23:08:55 Europe/Berlin] Active tenants for October: 3
+[28-May-2025 23:08:55 Europe/Berlin] Charges for October: 0
+[28-May-2025 23:08:55 Europe/Berlin] Active tenants for November: 3
+[28-May-2025 23:08:55 Europe/Berlin] Charges for November: 0
+[28-May-2025 23:08:55 Europe/Berlin] Active tenants for December: 3
+[28-May-2025 23:08:55 Europe/Berlin] Charges for December: 0
+[29-May-2025 21:23:02 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for January: 2
+[29-May-2025 21:23:02 Europe/Berlin] Charges for January: 0
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for February: 0
+[29-May-2025 21:23:02 Europe/Berlin] Charges for February: 0
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for March: 0
+[29-May-2025 21:23:02 Europe/Berlin] Charges for March: 0
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for April: 0
+[29-May-2025 21:23:02 Europe/Berlin] Charges for April: 0
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for May: 0
+[29-May-2025 21:23:02 Europe/Berlin] Charges for May: 0
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for June: 0
+[29-May-2025 21:23:02 Europe/Berlin] Charges for June: 0
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for July: 0
+[29-May-2025 21:23:02 Europe/Berlin] Charges for July: 0
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for August: 2
+[29-May-2025 21:23:02 Europe/Berlin] Charges for August: 0
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for September: 2
+[29-May-2025 21:23:02 Europe/Berlin] Charges for September: 0
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for October: 2
+[29-May-2025 21:23:02 Europe/Berlin] Charges for October: 0
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for November: 2
+[29-May-2025 21:23:02 Europe/Berlin] Charges for November: 0
+[29-May-2025 21:23:02 Europe/Berlin] Active tenants for December: 2
+[29-May-2025 21:23:02 Europe/Berlin] Charges for December: 0
+[29-May-2025 21:25:42 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for January: 2
+[29-May-2025 21:25:42 Europe/Berlin] Charges for January: 0
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for February: 0
+[29-May-2025 21:25:42 Europe/Berlin] Charges for February: 0
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for March: 0
+[29-May-2025 21:25:42 Europe/Berlin] Charges for March: 0
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for April: 0
+[29-May-2025 21:25:42 Europe/Berlin] Charges for April: 0
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for May: 0
+[29-May-2025 21:25:42 Europe/Berlin] Charges for May: 0
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for June: 0
+[29-May-2025 21:25:42 Europe/Berlin] Charges for June: 0
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for July: 0
+[29-May-2025 21:25:42 Europe/Berlin] Charges for July: 0
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for August: 2
+[29-May-2025 21:25:42 Europe/Berlin] Charges for August: 0
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for September: 2
+[29-May-2025 21:25:42 Europe/Berlin] Charges for September: 0
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for October: 2
+[29-May-2025 21:25:42 Europe/Berlin] Charges for October: 0
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for November: 2
+[29-May-2025 21:25:42 Europe/Berlin] Charges for November: 0
+[29-May-2025 21:25:42 Europe/Berlin] Active tenants for December: 2
+[29-May-2025 21:25:42 Europe/Berlin] Charges for December: 0
+[29-May-2025 21:26:29 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for January: 2
+[29-May-2025 21:26:29 Europe/Berlin] Charges for January: 0
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for February: 0
+[29-May-2025 21:26:29 Europe/Berlin] Charges for February: 0
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for March: 0
+[29-May-2025 21:26:29 Europe/Berlin] Charges for March: 0
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for April: 0
+[29-May-2025 21:26:29 Europe/Berlin] Charges for April: 0
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for May: 0
+[29-May-2025 21:26:29 Europe/Berlin] Charges for May: 0
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for June: 0
+[29-May-2025 21:26:29 Europe/Berlin] Charges for June: 0
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for July: 0
+[29-May-2025 21:26:29 Europe/Berlin] Charges for July: 0
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for August: 2
+[29-May-2025 21:26:29 Europe/Berlin] Charges for August: 0
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for September: 2
+[29-May-2025 21:26:29 Europe/Berlin] Charges for September: 0
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for October: 2
+[29-May-2025 21:26:29 Europe/Berlin] Charges for October: 0
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for November: 2
+[29-May-2025 21:26:29 Europe/Berlin] Charges for November: 0
+[29-May-2025 21:26:29 Europe/Berlin] Active tenants for December: 2
+[29-May-2025 21:26:29 Europe/Berlin] Charges for December: 0
+[29-May-2025 23:57:14 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for January: 5
+[29-May-2025 23:57:14 Europe/Berlin] Charges for January: 0
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for February: 0
+[29-May-2025 23:57:14 Europe/Berlin] Charges for February: 0
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for March: 0
+[29-May-2025 23:57:14 Europe/Berlin] Charges for March: 0
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for April: 0
+[29-May-2025 23:57:14 Europe/Berlin] Charges for April: 0
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for May: 0
+[29-May-2025 23:57:14 Europe/Berlin] Charges for May: 0
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for June: 0
+[29-May-2025 23:57:14 Europe/Berlin] Charges for June: 0
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for July: 0
+[29-May-2025 23:57:14 Europe/Berlin] Charges for July: 0
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for August: 5
+[29-May-2025 23:57:14 Europe/Berlin] Charges for August: 0
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for September: 5
+[29-May-2025 23:57:14 Europe/Berlin] Charges for September: 0
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for October: 5
+[29-May-2025 23:57:14 Europe/Berlin] Charges for October: 0
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for November: 5
+[29-May-2025 23:57:14 Europe/Berlin] Charges for November: 0
+[29-May-2025 23:57:14 Europe/Berlin] Active tenants for December: 5
+[29-May-2025 23:57:14 Europe/Berlin] Charges for December: 0
+[29-May-2025 23:57:29 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 5
+)
+
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for January: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for January: 0
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for February: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for February: 0
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for March: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for March: 0
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for April: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for April: 0
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for May: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for May: 0
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for June: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for June: 0
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for July: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for July: 0
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for August: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for August: 0
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for September: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for September: 0
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for October: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for October: 0
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for November: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for November: 0
+[29-May-2025 23:57:29 Europe/Berlin] Active tenants for December: 0
+[29-May-2025 23:57:29 Europe/Berlin] Charges for December: 0
+[29-May-2025 23:57:41 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for January: 5
+[29-May-2025 23:57:41 Europe/Berlin] Charges for January: 0
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for February: 0
+[29-May-2025 23:57:41 Europe/Berlin] Charges for February: 0
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for March: 0
+[29-May-2025 23:57:41 Europe/Berlin] Charges for March: 0
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for April: 0
+[29-May-2025 23:57:41 Europe/Berlin] Charges for April: 0
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for May: 0
+[29-May-2025 23:57:41 Europe/Berlin] Charges for May: 0
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for June: 0
+[29-May-2025 23:57:41 Europe/Berlin] Charges for June: 0
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for July: 0
+[29-May-2025 23:57:41 Europe/Berlin] Charges for July: 0
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for August: 5
+[29-May-2025 23:57:41 Europe/Berlin] Charges for August: 0
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for September: 5
+[29-May-2025 23:57:41 Europe/Berlin] Charges for September: 0
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for October: 5
+[29-May-2025 23:57:41 Europe/Berlin] Charges for October: 0
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for November: 5
+[29-May-2025 23:57:41 Europe/Berlin] Charges for November: 0
+[29-May-2025 23:57:41 Europe/Berlin] Active tenants for December: 5
+[29-May-2025 23:57:41 Europe/Berlin] Charges for December: 0
+[30-May-2025 02:15:24 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for January: 5
+[30-May-2025 02:15:24 Europe/Berlin] Charges for January: 0
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for February: 0
+[30-May-2025 02:15:24 Europe/Berlin] Charges for February: 0
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for March: 0
+[30-May-2025 02:15:24 Europe/Berlin] Charges for March: 0
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for April: 0
+[30-May-2025 02:15:24 Europe/Berlin] Charges for April: 0
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for May: 0
+[30-May-2025 02:15:24 Europe/Berlin] Charges for May: 0
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for June: 0
+[30-May-2025 02:15:24 Europe/Berlin] Charges for June: 0
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for July: 0
+[30-May-2025 02:15:24 Europe/Berlin] Charges for July: 0
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for August: 5
+[30-May-2025 02:15:24 Europe/Berlin] Charges for August: 0
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for September: 5
+[30-May-2025 02:15:24 Europe/Berlin] Charges for September: 0
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for October: 5
+[30-May-2025 02:15:24 Europe/Berlin] Charges for October: 0
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for November: 5
+[30-May-2025 02:15:24 Europe/Berlin] Charges for November: 0
+[30-May-2025 02:15:24 Europe/Berlin] Active tenants for December: 5
+[30-May-2025 02:15:24 Europe/Berlin] Charges for December: 0
+[30-May-2025 02:15:44 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for January: 5
+[30-May-2025 02:15:44 Europe/Berlin] Charges for January: 0
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for February: 0
+[30-May-2025 02:15:44 Europe/Berlin] Charges for February: 0
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for March: 0
+[30-May-2025 02:15:44 Europe/Berlin] Charges for March: 0
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for April: 0
+[30-May-2025 02:15:44 Europe/Berlin] Charges for April: 0
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for May: 0
+[30-May-2025 02:15:44 Europe/Berlin] Charges for May: 0
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for June: 0
+[30-May-2025 02:15:44 Europe/Berlin] Charges for June: 0
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for July: 0
+[30-May-2025 02:15:44 Europe/Berlin] Charges for July: 0
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for August: 5
+[30-May-2025 02:15:44 Europe/Berlin] Charges for August: 0
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for September: 5
+[30-May-2025 02:15:44 Europe/Berlin] Charges for September: 0
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for October: 5
+[30-May-2025 02:15:44 Europe/Berlin] Charges for October: 0
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for November: 5
+[30-May-2025 02:15:44 Europe/Berlin] Charges for November: 0
+[30-May-2025 02:15:44 Europe/Berlin] Active tenants for December: 5
+[30-May-2025 02:15:44 Europe/Berlin] Charges for December: 0
+[30-May-2025 04:14:19 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for January: 8
+[30-May-2025 04:14:19 Europe/Berlin] Charges for January: 0
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for February: 0
+[30-May-2025 04:14:19 Europe/Berlin] Charges for February: 0
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for March: 0
+[30-May-2025 04:14:19 Europe/Berlin] Charges for March: 0
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for April: 0
+[30-May-2025 04:14:19 Europe/Berlin] Charges for April: 0
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for May: 0
+[30-May-2025 04:14:19 Europe/Berlin] Charges for May: 0
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for June: 0
+[30-May-2025 04:14:19 Europe/Berlin] Charges for June: 0
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for July: 0
+[30-May-2025 04:14:19 Europe/Berlin] Charges for July: 0
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for August: 6
+[30-May-2025 04:14:19 Europe/Berlin] Charges for August: 0
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for September: 8
+[30-May-2025 04:14:19 Europe/Berlin] Charges for September: 0
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for October: 8
+[30-May-2025 04:14:19 Europe/Berlin] Charges for October: 0
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for November: 8
+[30-May-2025 04:14:19 Europe/Berlin] Charges for November: 0
+[30-May-2025 04:14:19 Europe/Berlin] Active tenants for December: 8
+[30-May-2025 04:14:19 Europe/Berlin] Charges for December: 0
+[30-May-2025 04:49:32 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[30-May-2025 04:49:32 Europe/Berlin] Active tenants for January: 8
+[30-May-2025 04:49:32 Europe/Berlin] Charges for January: 0
+[30-May-2025 04:49:32 Europe/Berlin] Active tenants for February: 0
+[30-May-2025 04:49:32 Europe/Berlin] Charges for February: 0
+[30-May-2025 04:49:32 Europe/Berlin] Active tenants for March: 0
+[30-May-2025 04:49:33 Europe/Berlin] Charges for March: 0
+[30-May-2025 04:49:33 Europe/Berlin] Active tenants for April: 0
+[30-May-2025 04:49:33 Europe/Berlin] Charges for April: 0
+[30-May-2025 04:49:33 Europe/Berlin] Active tenants for May: 0
+[30-May-2025 04:49:33 Europe/Berlin] Charges for May: 0
+[30-May-2025 04:49:33 Europe/Berlin] Active tenants for June: 0
+[30-May-2025 04:49:33 Europe/Berlin] Charges for June: 0
+[30-May-2025 04:49:33 Europe/Berlin] Active tenants for July: 0
+[30-May-2025 04:49:33 Europe/Berlin] Charges for July: 0
+[30-May-2025 04:49:33 Europe/Berlin] Active tenants for August: 6
+[30-May-2025 04:49:33 Europe/Berlin] Charges for August: 0
+[30-May-2025 04:49:33 Europe/Berlin] Active tenants for September: 8
+[30-May-2025 04:49:33 Europe/Berlin] Charges for September: 0
+[30-May-2025 04:49:33 Europe/Berlin] Active tenants for October: 8
+[30-May-2025 04:49:33 Europe/Berlin] Charges for October: 0
+[30-May-2025 04:49:33 Europe/Berlin] Active tenants for November: 8
+[30-May-2025 04:49:33 Europe/Berlin] Charges for November: 0
+[30-May-2025 04:49:33 Europe/Berlin] Active tenants for December: 8
+[30-May-2025 04:49:33 Europe/Berlin] Charges for December: 0
+[30-May-2025 06:46:46 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for January: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for January: 0
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for February: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for February: 0
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for March: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for March: 0
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for April: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for April: 0
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for May: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for May: 0
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for June: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for June: 0
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for July: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for July: 0
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for August: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for August: 0
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for September: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for September: 0
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for October: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for October: 0
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for November: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for November: 0
+[30-May-2025 06:46:46 Europe/Berlin] Active tenants for December: 0
+[30-May-2025 06:46:46 Europe/Berlin] Charges for December: 0
+[30-May-2025 07:00:44 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[30-May-2025 07:00:44 Europe/Berlin] PHP Warning:  Undefined array key 4 in C:\xampp\htdocs\bh_db\generate_report.php on line 59
+[30-May-2025 07:00:44 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in C:\xampp\htdocs\bh_db\generate_report.php:78
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 78
+[30-May-2025 07:00:54 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[30-May-2025 07:00:54 Europe/Berlin] PHP Warning:  Undefined array key 4 in C:\xampp\htdocs\bh_db\generate_report.php on line 59
+[30-May-2025 07:00:54 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in C:\xampp\htdocs\bh_db\generate_report.php:78
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 78
+[30-May-2025 07:03:54 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[30-May-2025 07:03:54 Europe/Berlin] Active tenants for August 2024: 1
+[30-May-2025 07:03:54 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.change' in 'field list' in C:\xampp\htdocs\bh_db\generate_report.php:147
+Stack trace:
+#0 C:\xampp\htdocs\bh_db\generate_report.php(147): mysqli->prepare('\r\n        SELEC...')
+#1 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 147
+[30-May-2025 07:03:58 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 07:03:58 Europe/Berlin] Active tenants for January 2025: 8
+[30-May-2025 07:03:58 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.change' in 'field list' in C:\xampp\htdocs\bh_db\generate_report.php:147
+Stack trace:
+#0 C:\xampp\htdocs\bh_db\generate_report.php(147): mysqli->prepare('\r\n        SELEC...')
+#1 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 147
+[30-May-2025 07:04:13 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for January: 1
+[30-May-2025 07:04:13 Europe/Berlin] Charges for January: 0
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for February: 0
+[30-May-2025 07:04:13 Europe/Berlin] Charges for February: 0
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for March: 0
+[30-May-2025 07:04:13 Europe/Berlin] Charges for March: 0
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for April: 0
+[30-May-2025 07:04:13 Europe/Berlin] Charges for April: 0
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for May: 0
+[30-May-2025 07:04:13 Europe/Berlin] Charges for May: 0
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for June: 0
+[30-May-2025 07:04:13 Europe/Berlin] Charges for June: 0
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for July: 0
+[30-May-2025 07:04:13 Europe/Berlin] Charges for July: 0
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for August: 1
+[30-May-2025 07:04:13 Europe/Berlin] Charges for August: 0
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for September: 1
+[30-May-2025 07:04:13 Europe/Berlin] Charges for September: 0
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for October: 1
+[30-May-2025 07:04:13 Europe/Berlin] Charges for October: 0
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for November: 1
+[30-May-2025 07:04:13 Europe/Berlin] Charges for November: 0
+[30-May-2025 07:04:13 Europe/Berlin] Active tenants for December: 1
+[30-May-2025 07:04:13 Europe/Berlin] Charges for December: 0
+[30-May-2025 07:07:18 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 4
+)
+
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for January: 1
+[30-May-2025 07:07:18 Europe/Berlin] Charges for January: 0
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for February: 0
+[30-May-2025 07:07:18 Europe/Berlin] Charges for February: 0
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for March: 0
+[30-May-2025 07:07:18 Europe/Berlin] Charges for March: 0
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for April: 0
+[30-May-2025 07:07:18 Europe/Berlin] Charges for April: 0
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for May: 0
+[30-May-2025 07:07:18 Europe/Berlin] Charges for May: 0
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for June: 0
+[30-May-2025 07:07:18 Europe/Berlin] Charges for June: 0
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for July: 0
+[30-May-2025 07:07:18 Europe/Berlin] Charges for July: 0
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for August: 1
+[30-May-2025 07:07:18 Europe/Berlin] Charges for August: 0
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for September: 1
+[30-May-2025 07:07:18 Europe/Berlin] Charges for September: 0
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for October: 1
+[30-May-2025 07:07:18 Europe/Berlin] Charges for October: 0
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for November: 1
+[30-May-2025 07:07:18 Europe/Berlin] Charges for November: 0
+[30-May-2025 07:07:18 Europe/Berlin] Active tenants for December: 1
+[30-May-2025 07:07:18 Europe/Berlin] Charges for December: 0
+[30-May-2025 07:08:53 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for January: 8
+[30-May-2025 07:08:53 Europe/Berlin] Charges for January: 0
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for February: 2
+[30-May-2025 07:08:53 Europe/Berlin] Charges for February: 0
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for March: 0
+[30-May-2025 07:08:53 Europe/Berlin] Charges for March: 0
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for April: 0
+[30-May-2025 07:08:53 Europe/Berlin] Charges for April: 0
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for May: 0
+[30-May-2025 07:08:53 Europe/Berlin] Charges for May: 0
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for June: 0
+[30-May-2025 07:08:53 Europe/Berlin] Charges for June: 0
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for July: 0
+[30-May-2025 07:08:53 Europe/Berlin] Charges for July: 0
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for August: 7
+[30-May-2025 07:08:53 Europe/Berlin] Charges for August: 0
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for September: 9
+[30-May-2025 07:08:53 Europe/Berlin] Charges for September: 0
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for October: 9
+[30-May-2025 07:08:53 Europe/Berlin] Charges for October: 0
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for November: 8
+[30-May-2025 07:08:53 Europe/Berlin] Charges for November: 0
+[30-May-2025 07:08:53 Europe/Berlin] Active tenants for December: 8
+[30-May-2025 07:08:53 Europe/Berlin] Charges for December: 0
+[30-May-2025 07:13:16 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 07:13:16 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.change' in 'field list' in C:\xampp\htdocs\bh_db\generate_report.php:152
+Stack trace:
+#0 C:\xampp\htdocs\bh_db\generate_report.php(152): mysqli->prepare('\r\n            S...')
+#1 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 152
+[30-May-2025 07:15:30 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 07:15:30 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.change' in 'field list' in C:\xampp\htdocs\bh_db\generate_report.php:152
+Stack trace:
+#0 C:\xampp\htdocs\bh_db\generate_report.php(152): mysqli->prepare('\r\n            S...')
+#1 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 152
+[30-May-2025 07:23:04 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 07:23:04 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.change' in 'field list' in C:\xampp\htdocs\bh_db\generate_report.php:152
+Stack trace:
+#0 C:\xampp\htdocs\bh_db\generate_report.php(152): mysqli->prepare('\r\n            S...')
+#1 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 152
+[30-May-2025 07:25:25 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 07:25:25 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.change' in 'field list' in C:\xampp\htdocs\bh_db\generate_report.php:152
+Stack trace:
+#0 C:\xampp\htdocs\bh_db\generate_report.php(152): mysqli->prepare('\r\n            S...')
+#1 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 152
+[30-May-2025 07:25:50 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 07:25:50 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.change' in 'field list' in C:\xampp\htdocs\bh_db\generate_report.php:152
+Stack trace:
+#0 C:\xampp\htdocs\bh_db\generate_report.php(152): mysqli->prepare('\r\n            S...')
+#1 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 152
+[30-May-2025 07:27:08 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 07:27:08 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.change' in 'field list' in C:\xampp\htdocs\bh_db\generate_report.php:152
+Stack trace:
+#0 C:\xampp\htdocs\bh_db\generate_report.php(152): mysqli->prepare('\r\n            S...')
+#1 {main}
+  thrown in C:\xampp\htdocs\bh_db\generate_report.php on line 152
+[30-May-2025 07:33:18 Europe/Berlin] POST data: Array
+(
+    [school_year] => 4
+    [semester] => 0
+)
+
+[30-May-2025 09:24:36 Europe/Berlin] POST data: Array
+(
+    [school_year] => 5
+    [semester] => 0
+)
+
+[30-May-2025 09:27:29 Europe/Berlin] POST data: Array
+(
+    [school_year] => 5
+    [semester] => 0
+)
+
+[30-May-2025 09:27:47 Europe/Berlin] POST data: Array
+(
+    [school_year] => 5
+    [semester] => 7
+)
+
+[30-May-2025 09:27:47 Europe/Berlin] No data found for school year 2024-2025, semester First Semester
+[30-May-2025 09:30:00 Europe/Berlin] POST data: Array
+(
+    [school_year] => 5
+    [semester] => 0
+)
+
+[30-May-2025 09:30:12 Europe/Berlin] POST data: Array
+(
+    [school_year] => 5
+    [semester] => 0
+)
+
+[30-May-2025 09:53:06 Europe/Berlin] POST data: Array
+(
+    [school_year] => 5
+    [semester] => 0
+)
+
+[30-May-2025 10:13:09 Europe/Berlin] POST data: Array
+(
+)
+
+[30-May-2025 10:13:09 Europe/Berlin] School year not provided
+[30-May-2025 10:36:43 Europe/Berlin] POST data: Array
+(
+    [school_year] => 5
+    [semester] => 0
+)
+
+[30-May-2025 10:39:06 Europe/Berlin] POST data: Array
+(
+    [school_year] => 5
+    [semester] => 0
+)
+
+[30-May-2025 11:03:35 Europe/Berlin] POST data: Array
+(
+    [school_year] => 6
+    [semester] => 0
+)
+
+[30-May-2025 11:03:35 Europe/Berlin] No data found for school year 2025-2026, semester Entire Year
+[30-May-2025 11:03:42 Europe/Berlin] POST data: Array
+(
+    [school_year] => 5
+    [semester] => 0
+)
+
+[30-May-2025 11:04:36 Europe/Berlin] POST data: Array
+(
+    [school_year] => 6
+    [semester] => 0
+)
+
+[30-May-2025 11:04:36 Europe/Berlin] No data found for school year 2025-2026, semester Entire Year
+[30-May-2025 11:09:53 Europe/Berlin] POST data: Array
+(
+)
+
+[30-May-2025 11:09:53 Europe/Berlin] School year not provided
+[30-May-2025 11:09:53 Europe/Berlin] POST data: Array
+(
+)
+
+[30-May-2025 11:09:53 Europe/Berlin] School year not provided
+[30-May-2025 11:49:27 Europe/Berlin] POST data: Array
+(
+)
+
+[30-May-2025 11:49:27 Europe/Berlin] School year not provided
+[30-May-2025 11:49:27 Europe/Berlin] POST data: Array
+(
+)
+
+[30-May-2025 11:49:27 Europe/Berlin] School year not provided
+[30-May-2025 11:58:29 Europe/Berlin] POST data: Array
+(
+)
+
+[30-May-2025 11:58:29 Europe/Berlin] School year not provided
+[30-May-2025 11:58:29 Europe/Berlin] POST data: Array
+(
+)
+
+[30-May-2025 11:58:29 Europe/Berlin] School year not provided
+[30-May-2025 12:15:26 Europe/Berlin] POST data: Array
+(
+    [school_year] => 7
+    [semester] => 0
+)
+
+[30-May-2025 12:15:26 Europe/Berlin] No data found for school year 2025-2026, semester Entire Year
+[30-May-2025 12:15:30 Europe/Berlin] POST data: Array
+(
+    [school_year] => 7
+    [semester] => 0
+)
+
+[30-May-2025 12:15:30 Europe/Berlin] No data found for school year 2025-2026, semester Entire Year
+[30-May-2025 12:18:25 Europe/Berlin] POST data: Array
+(
+    [school_year] => 7
+    [semester] => 0
+)
+
+[30-May-2025 12:19:21 Europe/Berlin] POST data: Array
+(
+    [school_year] => 7
+    [semester] => 0
+)
+
+[30-May-2025 12:21:18 Europe/Berlin] POST data: Array
+(
+    [school_year] => 7
+    [semester] => 0
+)
+
+[30-May-2025 12:22:37 Europe/Berlin] POST data: Array
+(
+    [school_year] => 7
+    [semester] => 0
+)
+
+[30-May-2025 12:52:34 Europe/Berlin] POST data: Array
+(
+    [school_year] => 7
+    [semester] => 0
+)
+
+[30-May-2025 12:54:59 Europe/Berlin] POST data: Array
+(
+    [school_year] => 7
+    [semester] => 0
+)
+

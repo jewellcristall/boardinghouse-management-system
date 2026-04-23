@@ -1,0 +1,143 @@
+/* Reset & Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #1A1A2E;
+  color: #fff;
+}
+.container {
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  margin-bottom: 20px;
+}
+.header h1 {
+  font-size: 32px;
+}
+.header p {
+  color: #aaa;
+  margin-bottom: 10px;
+}
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+.maintenance-btn, .add-room-btn {
+  background: #2c2f45;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.add-room-btn {
+  background: #805ad5;
+}
+
+/* Tabs */
+.floor-tabs {
+  display: flex;
+  background: #1d2035;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.tab {
+  flex: 1;
+  padding: 10px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.tab.active {
+  background: #2c2f45;
+}
+
+/* Floor Section */
+.floor {
+  background: #1d2035;
+  padding: 20px;
+  border-radius: 10px;
+}
+.floor-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+/* Rooms */
+.rooms {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.room-card {
+  background: #2c2f45;
+  border-radius: 10px;
+  padding: 20px;
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.room-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.room-info {
+  list-style: none;
+}
+.room-info li {
+  margin: 5px 0;
+}
+.badge {
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.badge.available {
+  background-color: #28a745;
+}
+
+/* Status Buttons */
+.status-btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  width: fit-content;
+}
+.in-progress {
+  background-color: #ffc107;
+  color: #333;
+}
+.needs-cleaning {
+  background-color: #dc3545;
+}
+
+/* Beds */
+.beds {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.bed {
+  width: 30px;
+  height: 20px;
+  background: #5a5f80;
+  border-radius: 4px;
+}
+.bed.occupied {
+  background: #805ad5;
+}
